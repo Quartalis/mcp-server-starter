@@ -1,0 +1,16 @@
+[project]
+name = "mcp-server-starter"
+version = "1.0.0"
+description = "A minimal MCP server with calculator and memory tools"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Quartalis", email = "hello@quartalis.co.uk"}]
+
+[project.urls]
+Homepage = "https://quartalis.co.uk"
+Repository = "https://github.com/Quartalis/mcp-server-starter"
+Store = "https://quartalis.co.uk/store"
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
