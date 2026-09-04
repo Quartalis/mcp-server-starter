@@ -1,10 +1,8 @@
 """
-MCP Server Starter — Free Edition
+MCP Server Starter
 A minimal MCP (Model Context Protocol) server with 2 example tools.
 
-Built by Quartalis (https://quartalis.co.uk)
-Premium version with 6 tools, Docker, and Claude integration:
-https://quartalis.co.uk/store/mcp-server-kit
+https://github.com/Quartalis/mcp-server-starter
 """
 
 import json

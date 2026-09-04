@@ -2,33 +2,17 @@
 
 A minimal **MCP (Model Context Protocol)** server with 2 working tools, ready to use with Claude Desktop and Claude Code.
 
-Built and maintained by [Quartalis](https://quartalis.co.uk).
+Built and maintained by [Darren Betney](https://github.com/Quartalis).
 
 ---
 
-## What's Included (Free Edition)
+## What's Included
 
-| Feature | Free | Premium |
-|---------|:----:|:-------:|
-| Calculator tool | Yes | Yes |
-| Memory (key-value store) tool | Yes | Yes |
-| Web scraper tool | - | Yes |
-| File search tool | - | Yes |
-| Database query tool | - | Yes |
-| HTTP request tool | - | Yes |
-| Docker deployment | - | Yes |
-| Claude Desktop config | Yes | Yes |
-| Claude Code integration | Yes | Yes |
-| Automated tests | Yes | Yes |
-| Priority support | - | Yes |
-
----
-
-## Upgrade to Premium
-
-The **premium MCP kit** includes 6 production-ready tools, Docker deployment, and full Claude Desktop/Code integration guides.
-
-**[Get the Premium MCP Kit at quartalis.co.uk/store](https://quartalis.co.uk/store/mcp-server-kit)**
+- Calculator tool
+- Memory (key-value store) tool
+- Claude Desktop config
+- Claude Code integration
+- Automated tests
 
 ---
 
@@ -152,7 +136,4 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ## Links
 
-- [Quartalis](https://quartalis.co.uk) — Software & game development
-- [Premium MCP Kit](https://quartalis.co.uk/store/mcp-server-kit) — 6 tools, Docker, full integration
-- [All Products](https://quartalis.co.uk/store) — Browse the full Quartalis store
 - [MCP Specification](https://modelcontextprotocol.io) — Official protocol docs
