@@ -1,5 +1,7 @@
 # MCP Server Starter
 
+[![CI](https://github.com/Quartalis/mcp-server-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/Quartalis/mcp-server-starter/actions/workflows/ci.yml)
+
 A minimal **MCP (Model Context Protocol)** server with 2 working tools, ready to use with Claude Desktop and Claude Code.
 
 Built and maintained by [Darren Betney](https://github.com/Quartalis).
@@ -28,8 +30,11 @@ cd mcp-server-starter
 ### 2. Run the tests
 
 ```bash
-python tests/test_tools.py
+pip install pytest
+python -m pytest -v tests
 ```
+
+`tests/test_tools.py` covers the two tool implementations; `tests/test_protocol.py` covers the JSON-RPC layer (`initialize`, `tools/list`, `tools/call`, error codes, `Content-Length` framing). The same suite runs in GitHub Actions on Python 3.10, 3.11 and 3.12 on every push and pull request (`.github/workflows/ci.yml`).
 
 ### 3. Configure Claude Desktop
 
@@ -98,11 +103,15 @@ Output: "Stored: project = My SaaS"
 
 ```
 mcp-server-starter/
+├── .github/
+│   └── workflows/
+│       └── ci.yml         # GitHub Actions: pytest on Python 3.10–3.12
 ├── src/
 │   ├── __init__.py
 │   └── server.py          # MCP server with tool handlers
 ├── tests/
-│   └── test_tools.py      # Unit tests for both tools
+│   ├── test_tools.py      # Unit tests for both tools
+│   └── test_protocol.py   # JSON-RPC handshake, tools/list, tools/call, framing
 ├── claude_desktop_config.json
 ├── pyproject.toml
 └── LICENSE
